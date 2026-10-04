@@ -159,40 +159,54 @@ We observed that different types of 3D printers are available in the market, suc
 
 **Image:**
 <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/73f94af3-a8ee-4f67-b2d0-43ff486bb958" />
-.
+
 
 ### 2. Use of Plastic Filament
 
 We observed that many 3D printers use plastic filament such as PLA and PETG. The filament is supplied from a spool and is used to create objects layer by layer.
 
-**Image:** Photo of a filament spool and 3D printer.
+**Image:** 
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/5eab8a41-c994-4b2a-ba7e-a5c7e0eb2878" />
+
 
 ### 3. Different Object Sizes
 
 We observed that 3D printers are available in different sizes. Small printers are suitable for small models and projects, while larger printers can produce bigger objects.
 
-**Image:** Photo showing a 3D printer and printed objects.
+**Image:** 
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/7bcaa882-4bdb-4c96-9f18-1c0ab9156745" />
+
+
 
 ### 4. 3D Printed Models and Parts
 
 In college laboratories and online markets, we observed different objects made using 3D printers, such as gears, phone stands, machine parts, toys, and project models. This shows that 3D printers can be used for many different purposes.
 
-**Image:** Photo of different 3D printed objects.
+**Image:** <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/5e062ada-e481-4812-8465-3e118137cd60" />
+
 
 ### 5. Need for Proper Calibration
 
 We observed that 3D printers need proper settings and calibration for good-quality printing. The build plate, temperature, printing speed, and material settings need to be adjusted correctly.
 
-**Image:** Photo of a 3D printer being calibrated or its build plate.
+**Image:** 
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/1b45847d-4956-4834-890b-47e63c003b9f" />
+
 
 ### 6. Customized Products
 
 We observed that 3D printing can be used to make customized products according to the user's requirements. This is useful for making unique shapes, prototypes, and replacement parts.
 
-**Image:** Photo of a customized 3D printed object.
+**Image:** 
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/db976329-8648-4dc6-a1a4-12762196c51d" />
+
 
 ### 7. Use in College Laboratories
 
 We observed that 3D printers can be useful in college laboratories for student projects, prototypes, engineering models, and practical learning. Students can quickly convert their digital designs into physical models.
 
-**Image:** Photo of a 3D printer in a college laboratory.
+**Image:** 
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/1a25a0d5-5c66-4d48-b11f-b13a04bd00fa" />
+
+ 8. cost estimation for the existing solution.
+
