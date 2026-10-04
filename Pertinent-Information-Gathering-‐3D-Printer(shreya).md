@@ -384,9 +384,11 @@ Purpose: PLA filament is the printing material that is melted and deposited laye
 
 
 7.| Sl. No. | Place Observed | Observation | Brief Description |
-|---------|----------------|-------------|-------------------|
-| 1 | Local Electronics Market | Availability of 3D printer components | Components such as stepper motors, wires, switches, power supplies and cooling fans are available and can be used for building a 3D printer. |
-| 2 | Online Market | Availability of 3D printers | Different types of 3D printers with different specifications, sizes and prices are available online. |
-| 3 | Online Market | Availability of 3D printing filament | Materials such as PLA and ABS filament are available in different colours and quantities for 3D printing. |
-| 4 | College Laboratory | Availability/use of 3D printers | College laboratories can provide 3D printers that help students understand additive manufacturing and the 3D printing process. |
-| 5 | College Laboratory | 3D-printed models and prototypes | 3D printing can be used to make prototypes, models and mechanical parts quickly for academic and engineering projects. |
+|---|---|---|---|
+| 1 | Local Market | Availability of 3D printer components | Components such as stepper motors, wires, switches, power supplies and cooling fans are available and can be useful for constructing a 3D printer. |
+| 2 | Online Market | Availability of complete 3D printers | Different types of 3D printers with different specifications, sizes and prices are available online. This helps in comparing existing products. |
+| 3 | Online Market | Availability of 3D printing filament | Materials such as PLA and ABS filament are available in different colours and quantities for making 3D-printed objects. |
+| 4 | College Laboratory | Existing 3D printing facilities | A 3D printer in the college laboratory can be studied to understand its components, operation and printing process. |
+| 5 | College Laboratory / Workshop | 3D-printed prototypes and models | 3D printers can be used to produce prototypes, educational models and mechanical parts quickly. |
+| 6 | Local Workshop | Availability of mechanical components | Parts such as bearings, rods, belts, screws and couplings can be obtained from local workshops or hardware shops. |
+| 7 | Online Market | Availability of replacement parts | Replacement parts such as nozzles, hot ends, print beds and belts are available online, making maintenance easier. |
