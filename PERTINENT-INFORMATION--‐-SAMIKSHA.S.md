@@ -22,9 +22,18 @@ Creality Ender 3 is a popular entry-level FDM 3D printer. It uses a Cartesian mo
 ### 2. Bambu Lab A1
 Bambu Lab A1 is a modern desktop FDM 3D printer with automatic calibration and high-speed printing. It uses a moving print bed and is designed to provide easy and reliable printing.
 
+<img width="447" height="447" alt="BAMBOO LAB A1" src="https://github.com/user-attachments/assets/24613306-6323-471c-8c30-295e52fa499f" />
+
+
 ### 3. Bambu Lab P1S
 Bambu Lab P1S is an enclosed FDM 3D printer designed for fast and reliable printing. It uses a CoreXY motion system and provides a more enclosed structure compared with open-frame printers.
 
+<img width="447" height="447" alt="BAMBOO LAB P1S" src="https://github.com/user-attachments/assets/868054be-3725-4740-abdd-e0469caa69b9" />
+
+
 ### 4. Prusa MK4S
 Prusa MK4S is a desktop FDM 3D printer designed with emphasis on reliability, print quality and repairability. It is an established printer platform used by makers, educational users and professionals.
+
+<img width="525" height="583" alt="PRUSA" src="https://github.com/user-attachments/assets/b65dbdb7-d018-4cfa-9125-6e79ecf07620" />
+
 
