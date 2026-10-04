@@ -209,3 +209,36 @@ These observations helped us understand the commonly used components, materials,
 | 2 | Bambu Lab A1 | FDM | ₹30,000–₹45,000 | Automatic calibration and easy operation |
 | 3 | Bambu Lab P1S | FDM | ₹45,000–₹60,000 | Enclosed design and high-speed printing |
 | 4 | Prusa MK4S | FDM | ₹80,000–₹1,00,000+ | Reliable and accurate printing |
+
+
+## References
+
+[1] Bergen Makerspace, “Bergen Makerspace Transportable 3D Printer,” Instructables. [Online]. Available: https://www.instructables.com/Bergen-Makerspace-Transportable-3D-Printer/
+
+[2] HomeCSP, “First 3D Printer: Custom Prusa i3,” Instructables. [Online]. Available: https://www.instructables.com/First-3d-Printer-Custom-Prusa-i3/
+
+[3] Alex Mous, “3D Printer – Guide to build a 3D printer,” GitHub. [Online]. Available: https://github.com/alex-mous/3D-Printer
+
+[4] Vybhav-Nag, “Beginner 3D Printer (with off-shelf Electronics),” Hackaday.io. [Online]. Available: https://hackaday.io/project/173834/components
+
+[5] Project3Dvet, “3D Printer Project – Tools and Parts List.” [Online]. Available: https://www.project3dvet.eu/diy-3d-printer/tools-and-parts-list
+
+[6] Learnbylayers, “How Does a 3D Printer Work?” [Online]. Available: https://www.learnbylayers.com/how-does-a-3d-printer-work/
+
+[7] MatterHackers, “Anatomy of a 3D Printer: How Does a 3D Printer Work?” [Online]. Available: https://www.matterhackers.com/articles/anatomy-of-a-3d-printer
+
+[8] D. McCreary, “FDM Printer Hardware and Operation,” Introduction to 3D Printing. [Online]. Available: https://dmccreary.github.io/3d-printing-course/chapters/08-fdm-printer-hardware/
+
+[9] D. English, “FDM 3D Printer Component Overview,” 3DPros. [Online]. Available: https://3dpros.com/guides/fdmreference
+
+[10] RealVision Online, “Anatomy of a 3D Printer: Understanding the Essential Components of FDM Machines.” [Online]. Available: https://realvisiononline.com/blog/anatomy-of-a-3d-printer-understanding-the-essential-components-of-fdm-machines
+
+[11] Digital Citizen, “How to Build a 3D Printer – Complete DIY Guide.” [Online]. Available: https://www.digitalcitizen.life/how-to-build-a-3d-printer/
+
+[12] 3D Printing Basics, “What Is an FDM 3D Printer? Ultimate Guide.” [Online]. Available: https://3dprintingbasics.com/blog/what-is-an-fdm-3d-printer-2026-ultimate-guide/
+
+[13] CraftLayer India, “What Is FDM 3D Printing? Complete Beginner Guide.” [Online]. Available: https://craftlayerindia.com/blogs/3d-printing-basics/what-is-fdm-3d-printing-beginner-guide
+
+[14] Find My 3D Printer, “How Does a 3D Printer Work, From File to Finished Part?” [Online]. Available: https://findmy3dprinter.com/learn/how-does-a-3d-printer-work
+
+[15] Dr. D-Flo, “How to Build a 3D Printer (The Ultimate Guide),” YouTube, Jan. 3, 2020. [Online]. Available: https://www.youtube.com/watch?v=qub5chyIQ0s
