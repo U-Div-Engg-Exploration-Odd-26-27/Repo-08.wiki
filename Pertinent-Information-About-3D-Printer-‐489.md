@@ -9,6 +9,8 @@ A 3D printer is a modern manufacturing device that produces physical objects dir
 **For example, if we want to make a small plastic gear, we can design the gear on a computer and send the design to a 3D printer. The printer will build the gear layer by layer.**
   
 # ****Existing Solutions****
+There are already many solutions available in the market for making physical objects and prototypes. **CNC machines, injection molding machines, laser cutters, and ready-made products** are commonly used by industries and businesses. CNC machines provide accurate cutting and shaping, while injection molding is useful for producing large quantities of plastic products. Laser cutters are useful for cutting and engraving different materials. However, these machines can be expensive and may not be suitable for making small quantities or customized products. **3D printers provide an easier and more flexible solution** because they can create customized objects directly from a digital design with less setup.
+
  
 # ****4.Webpages Referred FOR 3D PRINTER****
  
