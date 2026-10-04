@@ -376,36 +376,17 @@ Purpose: PLA filament is the printing material that is melted and deposited laye
 
 ### References
 
-7.[1] Stratasys, "FDM 3D Printing Technology."  
+[1] Stratasys, "FDM 3D Printing Technology."  
 [2] UltiMaker, "Stereolithography (SLA) 3D Printing."  
 [3] Formlabs, "SLS 3D Printing Technology."  
 [4] Stratasys, "DLP 3D Printing Technology."  
 [5] Ministry of Heavy Industries, Government of India, "Additive Manufacturing Technologies."
 
 
-8.| Sl. No. | Place Observed | Observation | Brief Description |
+7.| Sl. No. | Place Observed | Observation | Brief Description |
 |---------|----------------|-------------|-------------------|
 | 1 | Local Electronics Market | Availability of 3D printer components | Components such as stepper motors, wires, switches, power supplies and cooling fans are available and can be used for building a 3D printer. |
 | 2 | Online Market | Availability of 3D printers | Different types of 3D printers with different specifications, sizes and prices are available online. |
 | 3 | Online Market | Availability of 3D printing filament | Materials such as PLA and ABS filament are available in different colours and quantities for 3D printing. |
 | 4 | College Laboratory | Availability/use of 3D printers | College laboratories can provide 3D printers that help students understand additive manufacturing and the 3D printing process. |
 | 5 | College Laboratory | 3D-printed models and prototypes | 3D printing can be used to make prototypes, models and mechanical parts quickly for academic and engineering projects. |
-
-| Sl. No. | Component | Approx. Cost (₹) |
-|---|---|---:|
-| 1 | Arduino/Controller Board | ₹1,000 |
-| 2 | Stepper Motors (4) | ₹2,000 |
-| 3 | Stepper Motor Drivers | ₹600 |
-| 4 | Hot End Assembly | ₹800 |
-| 5 | Heated Bed | ₹1,000 |
-| 6 | Extruder Mechanism | ₹700 |
-| 7 | 3D Printer Frame | ₹2,000 |
-| 8 | Linear Rods/Rails & Bearings | ₹1,500 |
-| 9 | Lead Screws & Couplers | ₹800 |
-| 10 | Power Supply | ₹800 |
-| 11 | Limit Switches & Sensors | ₹300 |
-| 12 | Belts, Pulleys & Gears | ₹600 |
-| 13 | Cooling Fans | ₹300 |
-| 14 | Wires, Connectors & Screws | ₹500 |
-| 15 | LCD/Control Interface | ₹500 |
-| | **Total Estimated Cost** | **₹13,400** |
