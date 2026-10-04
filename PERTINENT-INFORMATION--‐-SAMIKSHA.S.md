@@ -37,3 +37,51 @@ Prusa MK4S is a desktop FDM 3D printer designed with emphasis on reliability, pr
 <img width="525" height="583" alt="PRUSA" src="https://github.com/user-attachments/assets/b65dbdb7-d018-4cfa-9125-6e79ecf07620" />
 
 
+## 4. Webpages Referred
+
+1. Instructables – Bergen Makerspace Transportable 3D Printer  
+https://www.instructables.com/Bergen-Makerspace-Transportable-3D-Printer/
+
+2. Instructables – Custom Prusa i3 3D Printer  
+https://www.instructables.com/First-3d-Printer-Custom-Prusa-i3/
+
+3. GitHub – 3D Printer Project  
+https://github.com/alex-mous/3D-Printer
+
+4. Hackaday.io – Beginner 3D Printer  
+https://hackaday.io/project/173834/components
+
+5. Project3Dvet – DIY 3D Printer Tools and Parts List  
+https://www.project3dvet.eu/diy-3d-printer/tools-and-parts-list
+
+6. Learnbylayers – How Does a 3D Printer Work?  
+https://www.learnbylayers.com/how-does-a-3d-printer-work/
+
+7. MatterHackers – Anatomy of a 3D Printer  
+https://www.matterhackers.com/articles/anatomy-of-a-3d-printer
+
+8. DMcCreary – FDM Printer Hardware and Operation  
+https://dmccreary.github.io/3d-printing-course/chapters/08-fdm-printer-hardware/
+
+9. 3DPros – FDM Printer Component Guide  
+https://3dpros.com/guides/fdmreference
+
+10. RealVision Online – Anatomy of a 3D Printer  
+https://realvisiononline.com/blog/anatomy-of-a-3d-printer-understanding-the-essential-components-of-fdm-machines
+
+11. Digital Citizen – How to Build a 3D Printer  
+https://www.digitalcitizen.life/how-to-build-a-3d-printer/
+
+12. 3D Printing Basics – FDM 3D Printer Guide  
+https://3dprintingbasics.com/blog/what-is-an-fdm-3d-printer-2026-ultimate-guide/
+
+13. CraftLayer India – FDM 3D Printing Beginner Guide  
+https://craftlayerindia.com/blogs/3d-printing-basics/what-is-fdm-3d-printing-beginner-guide
+
+14. Find My 3D Printer – How Does a 3D Printer Work?  
+https://findmy3dprinter.com/learn/how-does-a-3d-printer-work
+
+15. Dr. D-Flo – How to Build a 3D Printer  
+https://www.youtube.com/watch?v=qub5chyIQ0s
+
+
