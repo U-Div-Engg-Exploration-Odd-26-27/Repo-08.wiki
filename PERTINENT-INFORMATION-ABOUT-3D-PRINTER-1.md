@@ -185,6 +185,3 @@ Temperature control is important for melting the filament and maintaining proper
 
 A suitable power supply provides the electrical energy required to operate the motors, heating elements, and electronic components.
 
-Conclusion
-
-The study helped us understand the materials, mechanical parts, electronic components, and software required for 3D printing. These findings will help us plan the design, choose suitable components, and build a functional 3D printer for our engineering project.
