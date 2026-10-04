@@ -347,6 +347,7 @@ Spool holder
 
 Filament guide
 
-
 Purpose: PLA filament is the printing material that is melted and deposited layer by layer to create the 3D objects
+
+
 
