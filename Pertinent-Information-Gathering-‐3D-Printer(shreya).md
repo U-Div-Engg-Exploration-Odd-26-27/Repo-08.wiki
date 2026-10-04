@@ -364,3 +364,21 @@ Purpose: PLA filament is the printing material that is melted and deposited laye
 | 11 | Power Supply | Supplies the required electrical power to the controller, motors, heaters and fans. | https://www.digitalcitizen.life/how-to-build-a-3d-printer/ | Power supply | Power supply mounting |
 
 
+## 6. Direct Solutions Available for the Need Statements
+
+| Sl. No. | Direct Solution | Brief Description | Citation |
+|---|---|---|---|
+| 1 | FDM / FFF 3D Printer | Uses thermoplastic filament that is heated and deposited layer by layer through a nozzle to build a 3D object. | [1] |
+| 2 | SLA 3D Printer | Uses a UV laser to cure liquid resin layer by layer to produce detailed and accurate parts. | [2] |
+| 3 | SLS 3D Printer | Uses a laser to fuse polymer powder layer by layer to create the required 3D object. | [3] |
+| 4 | DLP 3D Printer | Uses a digital light projector to cure liquid resin and form an object layer by layer. | [4] |
+| 5 | SLM 3D Printer | Uses a high-energy laser to melt metal powder layer by layer to manufacture metal components. | [5] |
+
+### References
+
+[1] Stratasys, "FDM 3D Printing Technology."  
+[2] UltiMaker, "Stereolithography (SLA) 3D Printing."  
+[3] Formlabs, "SLS 3D Printing Technology."  
+[4] Stratasys, "DLP 3D Printing Technology."  
+[5] Ministry of Heavy Industries, Government of India, "Additive Manufacturing Technologies."
+
