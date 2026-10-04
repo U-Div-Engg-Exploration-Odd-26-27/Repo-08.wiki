@@ -148,4 +148,51 @@ A 3D printer has several important parts:
 
 ### ****Creality K1 is a high-speed CoreXY FDM 3D printer designed for rapid printing.It features an enclosed printing chamber and automatic bed leveling for reliable printin****
 <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/8d9c1c49-c965-41ba-aea9-4b1d3ca4245d" />
- 
+
+  # ****7. OBSERVATIONS FROM LOCAL MARKET, ONLINE MARKET AND COLLEGE LABS****
+
+During the observation of local markets, online markets, and college laboratories, we found several useful ideas related to 3D printing. These observations helped us understand how 3D printers are used and what features can be improved.
+
+### 1. Different Types of 3D Printers
+
+We observed that different types of 3D printers are available in the market, such as FDM and resin printers. FDM printers are commonly used for making models, prototypes, and small parts.
+
+**Image:**
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/73f94af3-a8ee-4f67-b2d0-43ff486bb958" />
+.
+
+### 2. Use of Plastic Filament
+
+We observed that many 3D printers use plastic filament such as PLA and PETG. The filament is supplied from a spool and is used to create objects layer by layer.
+
+**Image:** Photo of a filament spool and 3D printer.
+
+### 3. Different Object Sizes
+
+We observed that 3D printers are available in different sizes. Small printers are suitable for small models and projects, while larger printers can produce bigger objects.
+
+**Image:** Photo showing a 3D printer and printed objects.
+
+### 4. 3D Printed Models and Parts
+
+In college laboratories and online markets, we observed different objects made using 3D printers, such as gears, phone stands, machine parts, toys, and project models. This shows that 3D printers can be used for many different purposes.
+
+**Image:** Photo of different 3D printed objects.
+
+### 5. Need for Proper Calibration
+
+We observed that 3D printers need proper settings and calibration for good-quality printing. The build plate, temperature, printing speed, and material settings need to be adjusted correctly.
+
+**Image:** Photo of a 3D printer being calibrated or its build plate.
+
+### 6. Customized Products
+
+We observed that 3D printing can be used to make customized products according to the user's requirements. This is useful for making unique shapes, prototypes, and replacement parts.
+
+**Image:** Photo of a customized 3D printed object.
+
+### 7. Use in College Laboratories
+
+We observed that 3D printers can be useful in college laboratories for student projects, prototypes, engineering models, and practical learning. Students can quickly convert their digital designs into physical models.
+
+**Image:** Photo of a 3D printer in a college laboratory.
