@@ -85,3 +85,59 @@ https://findmy3dprinter.com/learn/how-does-a-3d-printer-work
 https://www.youtube.com/watch?v=qub5chyIQ0s
 
 
+
+## Q4. What components/sub-components are needed?
+
+The following components and sub-components are required for the design and development of an FDM 3D printer.
+
+### Mechanical Components
+
+1. **Frame** – Provides the main structural support for all the printer components.
+
+2. **Linear Rails / Linear Rods** – Guide the moving parts in a straight path.
+
+3. **Belts and Pulleys** – Transfer the rotational motion of the motors into linear movement along the required axis.
+
+4. **Lead Screws** – Convert the rotational motion of the motor into controlled linear movement, mainly for the Z-axis.
+
+5. **Print Bed** – Provides the surface on which the printed object is formed.
+
+6. **Bed Support** – Holds the print bed firmly and allows it to move when required.
+
+7. **Extruder** – Feeds the filament towards the hotend.
+
+8. **Hotend** – Heats the filament so that it can be deposited through the nozzle.
+
+9. **Nozzle** – Deposits the melted filament onto the print bed in thin layers.
+
+10. **Cooling Fan** – Helps cool the printed material and printer components.
+
+### Electronic Components
+
+11. **Stepper Motors** – Provide controlled rotational movement for the X, Y and Z axes and extrusion.
+
+12. **Controller Board** – Controls the motors, heaters, fans and sensors according to the printing instructions.
+
+13. **Stepper Motor Drivers** – Control the operation and movement of the stepper motors.
+
+14. **Thermistors / Temperature Sensors** – Measure the temperature of the hotend and heated bed.
+
+15. **Power Supply** – Provides electrical power to the controller, motors, heaters and other electronic components.
+
+16. **End Stops / Limit Switches** – Detect the position limits of the moving axes.
+
+17. **Wiring and Connectors** – Connect the different electrical and electronic components.
+
+### Software Components
+
+18. **Firmware** – Controls the hardware of the printer and interprets the printing commands.
+
+19. **Slicing Software** – Converts a 3D model into instructions that the printer can follow.
+
+20. **3D Modelling Software** – Used to create or modify the digital 3D model before printing.
+
+### Interaction Between Components
+
+The controller receives printing instructions from the firmware. The stepper motors move the printer along the required axes using belts, pulleys and lead screws. The extruder pushes filament into the hotend, where it is heated and deposited through the nozzle. The print bed supports the object while it is built layer by layer. Temperature and position sensors provide information to the controller for proper operation.
+
+
