@@ -178,3 +178,27 @@ The following are existing 3D printers available in the market and were studied 
 The study of these existing market solutions helped us understand the commonly used frame structures, motion mechanisms, extrusion systems, print beds, electronic components and control systems. These solutions can be used as references while developing our proposed 3D printer.
 
 
+##  Observations from Online Market and College Laboratory
+
+The following observations were made by studying existing 3D printers, online products, components and available resources.
+
+1. **3D Printer Frame**  
+   Most FDM 3D printers use a rigid frame made from aluminium profiles or similar structural materials. A strong frame helps maintain stability during printing.
+
+2. **Motion System**  
+   Belts, pulleys, linear rods or rails and lead screws are commonly used to move the print head or print bed accurately along the required axes.
+
+3. **Extrusion System**  
+   Existing printers use an extruder, hotend and nozzle to feed, melt and deposit thermoplastic filament layer by layer.
+
+4. **Electronic Control System**  
+   3D printers require a controller board, stepper motors, motor drivers, temperature sensors and power supply to control the printing process.
+
+5. **Print Bed and Heating System**  
+   The print bed provides a surface for the object to be printed. Many FDM printers use a heated bed to improve adhesion and printing quality.
+
+### Conclusion
+
+These observations helped us understand the commonly used components, materials, mechanisms and electronic systems in existing 3D printers. They will be useful while selecting suitable components for our proposed design.
+
+
