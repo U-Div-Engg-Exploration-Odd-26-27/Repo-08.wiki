@@ -349,5 +349,18 @@ Filament guide
 
 Purpose: PLA filament is the printing material that is melted and deposited layer by layer to create the 3D objects
 
+| Sl. No. | Components or Parts Used | Mechanism / Working Principle | Identified Link | Electronics | Mechanical |
+|---|---|---|---|---|---|
+| 1 | Hot End | Heats the filament and melts it before deposition through the nozzle. | https://www.prusa3d.com/page/3d-printer-glossary_341/ | Heater, thermistor | Heat block, heat sink |
+| 2 | Arduino Mega | Processes commands and controls the different operations of the printer. | https://docs.arduino.cc/hardware/mega-2560/ | Microcontroller | Board mounting |
+| 3 | Build Platform | Provides a stable surface on which the printed object is formed layer by layer. | https://www.matterhackers.com/articles/anatomy-of-a-3d-printer | — | Print platform |
+| 4 | Heating Element | Converts electrical energy into heat for heating the hot end or build platform. | https://www.prusa3d.com/page/3d-printer-glossary_341/ | Heater | Heater mounting |
+| 5 | Stepper Motors | Convert electrical signals into precise rotational movement of the printer axes. | https://www.digitalcitizen.life/how-to-build-a-3d-printer/ | Motor driver | Motor mount |
+| 6 | Cooling Fan | Removes excess heat and helps cool the printed material during printing. | https://www.prusa3d.com/page/3d-printer-glossary_341/ | Fan | Fan mount |
+| 7 | Frame | Provides structural support and maintains the alignment of the printer components. | https://reprap.org/wiki/RepRap | — | Frame structure |
+| 8 | Belts | Transfer rotary motion from the stepper motors to produce linear movement of the axes. | https://www.digitalcitizen.life/how-to-build-a-3d-printer/ | Stepper motor | Timing belts and pulleys |
+| 9 | Display Screen | Provides a user interface for viewing printer status and selecting basic operations. | https://marlinfw.org/docs/features/lcd_controller.html | Display module | Display support |
+| 10 | Filament Holder | Supports the filament spool and allows smooth feeding of filament during printing. | https://www.project3dvet.eu/diy-3d-printer/tools-and-parts-list | — | Spool holder |
+| 11 | Power Supply | Supplies the required electrical power to the controller, motors, heaters and fans. | https://www.digitalcitizen.life/how-to-build-a-3d-printer/ | Power supply | Power supply mounting |
 
 
