@@ -1,53 +1,352 @@
-# Pertinent Information Gathering – 3D Printer
+1. What kind of information sources are to be searched?
 
-## 1. What kind of information sources are to be searched?
+For the 3D Printer project, different sources of information will be searched to collect relevant information about existing products and solutions. The following sources will be referred to:
 
-The following information sources will be searched for the 3D Printer project:
+1. Internet:
+   Websites will be searched to obtain information about existing 3D printers, their features, working principles, construction, and applications.
 
-1. Internet websites
-2. YouTube videos
-3. Engineering journals
-4. Patents
-5. Books
-6. Local shops
-7. Online sites and marketplaces
-8. DIY project websites such as Instructables, Engineers Garage, Adafruit Forum and Arduino Forum.
+2. YouTube Videos:
+   YouTube videos will be referred to understand the working, construction, operation, and DIY development of 3D printers.
 
-These sources will be used to collect information about existing 3D printer products, their components, working principles and designs.
+3. Journals:
+   Technical and research journals will be searched to obtain detailed and reliable information related to 3D printing technology and its mechanisms.
 
-## 2. What are the existing solutions to the problem?
+4. Patents:
+   Patents will be searched to identify existing designs, mechanisms, and technical solutions related to 3D printers.
 
-The existing solutions for 3D printing include different types of 3D printers:
+5. Books:
+   Books will be referred to understand the basic principles, construction, mechanisms, and technologies involved in 3D printing.
 
-1. FDM (Fused Deposition Modeling) 3D Printer:
-   It uses a heated nozzle to melt thermoplastic filament and deposits it layer by layer to create a 3D object.
+6. Local Shops:
+   Local shops will be visited to collect information about components available for a 3D printer and to understand their availability.
 
-2. SLA (Stereolithography) 3D Printer:
-   It uses a light source to cure liquid resin layer by layer. It provides high accuracy and a smooth surface finish.
+7. Online Sites:
+   Online sites will be searched to study existing 3D printer products and to collect information about their components and specification
 
-3. SLS (Selective Laser Sintering) 3D Printer:
-   It uses a laser to fuse polymer powder layer by layer. It is suitable for producing strong and complex parts.
+2. What are the existing solutions to the problem?
 
-These technologies provide different solutions depending on requirements such as cost, accuracy, surface finish, strength and complexity.
+The existing solutions for 3D printing include different types of 3D printers that are commercially available and used for producing three-dimensional objects. Some of the commonly available solutions are:
 
-## 3. Have you gone through any DIY projects?
+1. FDM (Fused Deposition Modeling) 3D Printer – Uses thermoplastic filament and deposits it layer by layer to create a three-dimensional object.
 
-Yes. Several DIY 3D printer projects and build guides were studied to understand the construction, mechanical parts, electronics, software and working of 3D printers.
+2. SLA (Stereolithography) 3D Printer – Uses liquid resin and cures it layer by layer using a light source.
 
-The following 15 webpages were referred to:
+3. SLS (Selective Laser Sintering) 3D Printer – Uses powdered material and selectively fuses the material layer by layer.
 
-1. RepRap – Build a RepRap
-2. RepRap – Printer Build Instructions Outline
-3. RepRap – Prusa/Mendel Build Information
-4. RepRap – The Incomplete RepRap Beginner's Guide
-5. RepRap – RepRapPro Huxley Build Manual
-6. RepRap – RepRapPro Mendel
-7. RepRap – RepRapPro Tricolour
-8. RepRap – RepRap Darwin
-9. Arduino Project Hub – Make Your Own 3D Printer
-10. Hackaday – Beginner 3D Printer
-11. Superb Tech – DIY 3D Printer Electronics Assembly
-12. YouTube – DIY 3D Printer Electronics
-13. YouTube – Homemade 3D Printer Components
-14. Dallas Makerspace – How to Build a RepRap 3D Printer
-15. ELEGOO – DIY Arduino 3D Printer
+4. Resin 3D Printer – Uses liquid photopolymer resin to produce detailed 3D objects.
+
+5. DIY 3D Printer – A 3D printer assembled using separately available mechanical and electronic components.
+
+These existing solutions will be studied to understand their working principles, components, construction, advantages, and limitations.
+
+3. Have you gone through any DIY projects?
+
+Yes, I have gone through various DIY projects related to 3D Printers. The following 15 webpages were referred to:
+
+1. 3D Printer – Instructables
+   https://www.instructables.com/3D-printer/
+
+2. 3D Printers – Instructables
+   https://www.instructables.com/3D-Printers/
+
+3. How does a 3D Printer Work? – Instructables
+   https://content.instructables.com/ORIG/FTH/SJ93/JGGTVSLJ/FTHSJ93JGGTVSLJ.pdf
+
+4. DIY 3D Printer From Scratch – Arduino Forum
+   https://forum.arduino.cc/t/diy-3d-printer-from-scratch/355696
+
+5. Arduino Nano as 3D Printer Controller – Arduino Forum
+   https://forum.arduino.cc/t/arduino-nano-as-3d-printer-controller/272627
+
+6. 3D Printer Project – Arduino Forum
+   https://forum.arduino.cc/t/3d-printer-project/373171
+
+7. 3D Printer as my Final Year Project – Arduino Forum
+   https://forum.arduino.cc/t/3d-printer-as-my-final-year-project/209450
+
+8. Experienced Recommendations on an Arduino Based 3D Printer Kit – Arduino Forum
+   https://forum.arduino.cc/t/experienced-recommendations-on-an-arduino-based-3d-printer-kit/317649
+
+9. Making a 3D Printer – Arduino Forum
+   https://forum.arduino.cc/t/making-a-3d-printer/462708
+
+10. 3D Printer Using UNO R3 – Arduino Forum
+    https://forum.arduino.cc/t/3d-printer-using-uno-r3/464597
+
+11. Makeblock DIY 3D Printer Project with Arduino – Arduino Forum
+    https://forum.arduino.cc/t/makeblock-diy-3d-printer-project-with-arduino/241280
+
+12. Arduino 3D Printer and Laser Engraver – Arduino Forum
+    https://forum.arduino.cc/t/arduino-3d-printer-and-laser-engraver/666766
+
+13. Chocolate 3D Printer Help – Arduino Forum
+    https://forum.arduino.cc/t/chocolate-3d-printer-help-new-to-coding-arduino-and-all-things-3d-printer/551208
+
+14. From Loose Parts to Installable Kits with $150 3D Printer – Arduino Forum
+    https://forum.arduino.cc/t/from-loose-parts-to-installable-kits-with-150-3d-printer/937907
+
+15. 3D Print and Assembly – Instructables
+    https://content.instructables.com/F2C/TEBF/LT78J8KY/F2CTEBFLT78J8KY.pdf
+
+
+4. COMPONENTS AND SUB-COMPONENTS OF A 3D PRINTER
+
+1. Aluminium Extrusion Frame
+
+Sub-components:
+
+Aluminium extrusion profiles
+
+Corner brackets
+
+T-nuts
+
+Bolts and screws
+
+Rubber feet
+
+
+Purpose: Provides the rigid structure and supports the mechanical and electronic components of the printer. 
+
+2. NEMA 17 Stepper Motors
+
+Sub-components:
+
+Stepper motor
+
+Motor shaft
+
+Electrical connector
+
+Mounting holes
+
+
+Purpose: Provides accurate rotational movement for the X, Y, Z axes and extruder. 
+
+3. Linear Rods and Linear Bearings
+
+Sub-components:
+
+Hardened steel linear rods
+
+Linear bearings
+
+Bearing holders
+
+Mounting brackets
+
+
+Purpose: Guide the printer's moving parts smoothly along the required axis.
+
+4. GT2 Timing Belt and Pulley
+
+Sub-components:
+
+GT2 timing belt
+
+GT2 pulley
+
+Idler pulley
+
+Belt tensioner
+
+
+Purpose: Transfers stepper-motor rotation into accurate linear movement of the printer axes. 
+
+5. Lead Screw and Coupler
+
+Sub-components:
+
+T8 lead screw
+
+Brass nut
+
+Flexible coupler
+
+Bearing support
+
+
+Purpose: Converts rotary motion from the stepper motor into precise linear movement, especially for the Z-axis. 
+
+6. Extruder
+
+Sub-components:
+
+Extruder stepper motor
+
+Drive gear
+
+Idler gear
+
+Spring
+
+Filament guide
+
+
+Purpose: Grips and pushes the filament towards the hotend.
+
+7. Hotend and Nozzle
+
+Sub-components:
+
+Heater block
+
+Heater cartridge
+
+Thermistor
+
+Heat break
+
+Heat sink
+
+Cooling fan
+
+Nozzle
+
+
+Purpose: Heats the filament until it melts and deposits it through the nozzle to form each layer. 
+
+
+
+8. Heated Print Bed
+
+Sub-components:
+
+Heating element
+
+Thermistor
+
+Build plate
+
+Print surface
+
+Bed levelling screws/springs
+
+
+Purpose: Provides the surface on which the object is printed and helps improve adhesion and reduce warping. 
+
+
+
+9. Arduino Mega 2560
+
+Sub-components:
+
+ATmega2560 microcontroller
+
+Digital I/O pins
+
+Analog input pins
+
+USB port
+
+Power connector
+
+Reset button
+
+
+Purpose: Acts as the main microcontroller in a DIY printer electronics system.
+
+
+10. RAMPS 1.4 Controller Board
+
+Sub-components:
+
+Motor-driver sockets
+
+Heater outputs
+
+Thermistor inputs
+
+Endstop connectors
+
+Power terminals
+
+Arduino interface
+
+
+Purpose: Connects and controls the motors, heaters, thermistors and endstop switches in a DIY 3D printer system.
+
+
+11. A4988 Stepper Motor Driver
+
+Sub-components:
+
+A4988 driver IC
+
+Current-adjustment potentiometer
+
+Pin headers
+
+Heat dissipation area
+
+Purpose: Controls the current supplied to the stepper motors and supports microstepping for accurate movement. 
+
+12. Endstop / Limit Switches
+
+Sub-components:
+
+Microswitch
+
+Lever
+
+Connector
+
+Wires
+
+Mounting bracket
+
+
+Purpose: Detects the limits/home position of the printer axes.
+
+
+
+13. Power Supply Unit (PSU)
+
+Sub-components:
+
+AC input terminals
+
+DC output terminals
+
+Cooling fan
+
+Ventilation openings
+
+Power switch
+
+
+Purpose: Converts mains electrical power into the DC power required by the printer electronics, motors and heaters.
+
+
+
+14. LCD Display / Smart Controller
+
+Sub-components:
+
+LCD screen
+
+Rotary encoder/control knob
+
+SD-card reader
+
+Connector cables
+
+Control buttons
+
+
+Purpose: Allows the user to control printer settings and monitor the printing process.
+15. PLA Filament
+
+Sub-components:
+
+PLA plastic filament
+
+Filament spool
+
+Spool holder
+
+Filament guide
+
+
+Purpose: PLA filament is the printing material that is melted and deposited layer by layer to create the 3D objects
+
