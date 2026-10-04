@@ -382,7 +382,7 @@ Purpose: PLA filament is the printing material that is melted and deposited laye
 [4] Stratasys, "DLP 3D Printing Technology."  
 [5] Ministry of Heavy Industries, Government of India, "Additive Manufacturing Technologies."
 
-| Sl. No. | Place Observed | Observation | Brief Description |
+7.| Sl. No. | Place Observed | Observation | Brief Description |
 | 1 | Local Market | 3D Printer Components | Stepper motors, wires, switches, power supplies and cooling fans are available for constructing a 3D printer. |
 | 2 | Online Market | Complete 3D Printers | Different types of 3D printers with different specifications, sizes and prices are available online. |
 | 3 | Online Market | 3D Printing Filament | PLA and ABS filaments are available in different colours and quantities for making 3D-printed objects. |
@@ -390,3 +390,22 @@ Purpose: PLA filament is the printing material that is melted and deposited laye
 | 5 | College Laboratory | 3D-Printed Models | 3D printers can be used to produce prototypes, educational models and mechanical parts quickly. |
 | 6 | Local Workshop | Mechanical Components | Bearings, rods, belts, screws and couplings are available and can be used in a 3D printer. |
 | 7 | Online Market | Replacement Parts | Nozzles, hot ends, print beds and belts are available online for maintenance and repair. |
+
+8.| Sl. No. | Component | Approx. Cost (₹) |
+|---|---|---:|
+| 1 | Arduino/Controller Board | ₹1,000 |
+| 2 | Stepper Motors (4) | ₹2,000 |
+| 3 | Stepper Motor Drivers | ₹600 |
+| 4 | Hot End Assembly | ₹800 |
+| 5 | Heated Bed | ₹1,000 |
+| 6 | Extruder Mechanism | ₹700 |
+| 7 | 3D Printer Frame | ₹2,000 |
+| 8 | Linear Rods/Rails & Bearings | ₹1,500 |
+| 9 | Lead Screws & Couplers | ₹800 |
+| 10 | Power Supply | ₹800 |
+| 11 | Limit Switches & Sensors | ₹300 |
+| 12 | Belts, Pulleys & Gears | ₹600 |
+| 13 | Cooling Fans | ₹300 |
+| 14 | Wires, Connectors & Screws | ₹500 |
+| 15 | LCD/Control Interface | ₹500 |
+| | **Total Estimated Cost** | **₹13,400** |
