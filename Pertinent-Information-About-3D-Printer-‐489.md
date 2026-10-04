@@ -114,14 +114,19 @@ A 3D printer has several important parts:
 
 # Table 1 Information Collected by various sources 
 
-| Sl. No. | Components or Parts used | Mechanism / Working Principle Identified | Links |
-|---|---|---|---|
-|  | **Electronics** | **Mechanical** | |
-| 1 | Arduino Mega | Controls the motors, heating element, cooling fan, and other printer components. | |
-| 2 | Stepper Motor Driver | Controls the stepper motor by sending electrical pulses for precise movement. | |
-| 3 | Heating Element | Converts electrical energy into heat to melt the filament. | |
-| 4 | Cooling Fan | Removes heat and cools the printed filament after deposition. | |
-
+| Sl. No. | Component / Part | Working Principle | Source / Link | Electronics | Mechanical |
+|---|---|---|---|---|---|
+| 1 | Hot End | Heats the filament until it melts and allows it to be deposited through the nozzle. | https://www.prusa3d.com/page/3d-printer-glossary_341/ | Heater, thermistor | Heat block, heat sink, nozzle |
+| 2 | Arduino Mega | Acts as the main controller and processes instructions to control the printer. | https://www.digitalcitizen.life/how-to-build-a-3d-printer/ | Microcontroller board | Board mounting |
+| 3 | Build Platform | Provides a flat surface on which the 3D object is printed. | https://www.matterhackers.com/articles/anatomy-of-a-3d-printer | — | Print bed / platform |
+| 4 | Heating Element | Produces heat required to heat the build platform or hot end. | https://www.prusa3d.com/page/3d-printer-glossary_341/ | Heating element | Heater mounting |
+| 5 | Stepper Motors | Convert electrical pulses into controlled rotational movement for the printer axes. | https://www.digitalcitizen.life/how-to-build-a-3d-printer/ | Motor driver | Motor mount |
+| 6 | Cooling Fan | Removes heat from the hot end and helps cool the deposited material. | https://www.prusa3d.com/page/3d-printer-glossary_341/ | Fan | Fan mount |
+| 7 | Frame | Provides the main structural support and holds all printer components in position. | https://www.instructables.com/Bergen-Makerspace-Transportable-3D-Printer/ | — | Aluminium / rigid frame |
+| 8 | Belts | Transfer rotational motion from stepper motors to produce linear movement of the printer axes. | https://3dprintingbasics.com/blog/what-is-an-fdm-3d-printer-2026-ultimate-guide/ | Stepper motor | Timing belt and pulley |
+| 9 | Display Screen | Allows the user to view information and control printer functions. | https://www.digitalcitizen.life/how-to-build-a-3d-printer/ | Display module | Display mounting |
+| 10 | Filament Holder | Holds the filament spool and allows filament to feed smoothly into the extruder. | https://www.project3dvet.eu/diy-3d-printer/tools-and-parts-list | — | Spool holder |
+| 11 | Power Supply | Converts and provides the required electrical power to the printer components. | https://www.digitalcitizen.life/how-to-build-a-3d-printer/ | Power supply | Electrical mounting |
 
 ### ****The following are some existing 3D printers available in the market. They were studied to understand their design, working mechanism, components, features and possible solutions for our proposed 3D printer.****
  
