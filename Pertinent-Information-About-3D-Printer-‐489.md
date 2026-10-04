@@ -208,5 +208,42 @@ We observed that 3D printers can be useful in college laboratories for student p
 **Image:** 
 <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/1a25a0d5-5c66-4d48-b11f-b13a04bd00fa" />
 
- 8. cost estimation for the existing solution.
+# ****8. cost estimation for the existing solution****
 
+| S. No. | 3D Printer Model | Type | Estimated Cost (₹) |
+|--------:|------------------|------|-------------------:|
+| 1 | Bambu Lab A1 | FDM | ₹29,999 – ₹31,999 |
+| 2 | Anycubic Kobra 2 Neo | FDM | ₹14,999 |
+| 3 | Bambu Lab H2D | FDM | ₹2,04,999 – ₹2,19,999 |
+| 4 | Creality K1 | FDM | ₹45,999 – ₹61,999 |
+
+# ****REFERENCES:****
+[1] Arduino, “Arduino Mega 2560 Rev3,” Arduino Documentation. [Online]. Available: https://docs.arduino.cc/hardware/mega-2560/
+
+[2] Arduino, “Arduino Mega 2560 Rev3 Datasheet,” Arduino. [Online]. Available: https://docs.arduino.cc/resources/datasheets/A000067-datasheet.pdf
+
+[3] Prusa Research, “3D Printer Glossary,” Prusa Research. [Online]. Available: https://www.prusa3d.com/page/3d-printer-glossary_341/
+
+[4] Prusa Research, “How to Choose a 3D Printer,” Prusa Research. [Online]. Available: https://www.prusa3d.com/article/how-to-choose-a-3d-printer_1667/
+
+[5] Prusa Research, “Types of 3D Printers and Their Differences,” Prusa Research. [Online]. Available: https://www.prusa3d.com/
+
+[6] MatterHackers, “Anatomy of a 3D Printer,” MatterHackers. [Online]. Available: https://www.matterhackers.com/articles/anatomy-of-a-3d-printer
+
+[7] Digital Citizen, “How to Build a 3D Printer,” Digital Citizen. [Online]. Available: https://www.digitalcitizen.life/how-to-build-a-3d-printer/
+
+[8] Snapmaker, “3D Printer Anatomy: Main Components Explained,” Snapmaker. [Online]. Available: https://www.snapmaker.com/
+
+[9] All3DP, “3D Printer Components and Parts,” All3DP. [Online]. Available: https://all3dp.com/
+
+[10] Ultimaker, “3D Printing Technology and FFF,” Ultimaker. [Online]. Available: https://ultimaker.com/
+
+[11] Creality, “3D Printers and FDM Technology,” Creality. [Online]. Available: https://www.creality.com/
+
+[12] Bambu Lab, “3D Printing Technology and Printers,” Bambu Lab. [Online]. Available: https://www.bambulab.com/
+
+[13] Anycubic, “FDM 3D Printers,” Anycubic. [Online]. Available: https://www.anycubic.com/
+
+[14] RepRap, “RepRap 3D Printer Project,” RepRap. [Online]. Available: https://reprap.org/
+
+[15] Marlin Firmware, “Marlin 3D Printer Firmware,” Marlin. [Online]. Available: https://marlinfw.org/
