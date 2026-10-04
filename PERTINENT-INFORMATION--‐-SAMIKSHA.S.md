@@ -205,17 +205,15 @@ These observations helped us understand the commonly used components, materials,
 
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h2><span>Q8. Cost Estimation of Existing Solutions</span></h2><p><span>Existing commercial 3D printers are available in different price ranges depending on their features, printing speed, build volume and automation. Advanced and professional models are generally more expensive.</span></p>
-Existing Solution | Type | Approximate Price Range | Main Features
--- | -- | -- | --
-Creality Ender 3 Series | FDM | ₹15,000–₹25,000 | Basic, suitable for beginners
-Anycubic Kobra Series | FDM | ₹20,000–₹35,000 | Auto-leveling and easy operation
-Bambu Lab A1 | FDM | ₹30,000–₹45,000 | Automatic calibration and fast printing
-Creality K1 Series | FDM | ₹40,000–₹60,000 | High-speed CoreXY printing
-Bambu Lab X1 Carbon | FDM | ₹1,00,000+ | Advanced automation and monitoring
+<!--StartFragment--><html><head></head><body><h2><span><span>Q8. Calculate the cost estimation for the existing solution.</span></span></h2><p><span><span>Existing </span>3D printers are available in different price ranges depending on their features, printing speed, build volume and <span>level of automation. The following table gives an approximate comparison of some existing market solutions.</span></span></p>
+Sl. No. | Existing Solution | Type | Approximate Cost | Main Features
+-- | -- | -- | -- | --
+1 | Creality Ender 3 Series | FDM | ₹15,000–₹25,000 | Basic and suitable for beginners
+2 | Anycubic Kobra Series | FDM | ₹20,000–₹35,000 | Auto-leveling and easy operation
+3 | Bambu Lab A1 | FDM | ₹30,000–₹45,000 | Automatic calibration and fast printing
+4 | Creality K1 Series | FDM | ₹40,000–₹60,000 | High-speed CoreXY printing
+5 | Bambu Lab X1 Carbon | FDM | ₹1,00,000+ | Advanced automation and monitoring
 
-<h3><span>Conclusion</span></h3><p><span>The study shows that existing commercial 3D printers can be costly, especially models with advanced features. Therefore, our project aims to explore a simpler and more affordable 3D printer design by selecting suitable mechanical and electronic components while maintaining acceptable printing performance.</span></p></body></html><!--EndFragment-->
+<h3><span>Conclusion</span></h3><p><span>The study shows that existing commercial 3D printers can be costly, especially models with advanced features. Therefore, our project aims to <span>develop</span> a simpler and more affordable 3D printer by selecting suitable mechanical and electronic components while maintaining acceptable printing performance.</span></p></body></html><!--EndFragment-->
 </body>
 </html>
-
-
