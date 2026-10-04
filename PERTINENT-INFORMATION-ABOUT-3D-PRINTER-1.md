@@ -8,16 +8,16 @@ A 3D printer is a machine that creates three-dimensional objects from a digital 
 ***
 # **1.Bambu Lab A1 An FDM 3D printer**
 
-<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/1f55a651-777d-4d71-b7a7-c286bd949f86" />
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/1f55a651-777d-4d71-b7a7-c286bd949f86" />
 
 
 # **2.Original Prusa MINI+ A compact FDM/FFF printer**
 ***
-<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/91f4dd17-93d1-487f-9981-72bce6cfe555" />
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/91f4dd17-93d1-487f-9981-72bce6cfe555" />
 
 # **3.Anycubic Kobra 2 An FDM 3D printer**
 ***
-<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/cd89634f-4cc3-4621-9bc2-134a0e6a4d81" />
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/cd89634f-4cc3-4621-9bc2-134a0e6a4d81" />
 
 
 
@@ -53,13 +53,13 @@ The quality and speed of printing depend on several parameters:
 ***
 Supports all the components and provides a rigid structure.
 
-<img width="391" height="255" alt="image" src="https://github.com/user-attachments/assets/2721899f-1bba-4312-afd0-a424f2faa490" />
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/2721899f-1bba-4312-afd0-a424f2faa490" />
 
 # **Filament**
 ***
 Acts as the raw material used to make the object.
 
-<img width="554" height="554" alt="image" src="https://github.com/user-attachments/assets/2bf2722d-0377-4071-9b9e-0ef008f91c08" />
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/2bf2722d-0377-4071-9b9e-0ef008f91c08" />
 
 # **Extruder**
 ***
@@ -71,13 +71,13 @@ Feeds the filament toward the nozzle.
 ***
 Melts and deposits the filament layer by layer.
 
-<img width="554" height="554" alt="image" src="https://github.com/user-attachments/assets/1864c793-dfa7-44bb-ade7-d530b9823bab" />
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/1864c793-dfa7-44bb-ade7-d530b9823bab" />
 
 # **Heated Bed / Build Plate**
 ***
 Supports the object while it is being printed.
 
-<img width="554" height="554" alt="image" src="https://github.com/user-attachments/assets/d8df46ea-b799-4332-988e-3178a004e9b1" />
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/d8df46ea-b799-4332-988e-3178a004e9b1" />
 
 # **Stepper Motors**
 ***
@@ -89,25 +89,25 @@ Move the print head or bed along the X, Y and Z axes.
 ***
 Guide the moving parts smoothly and accurately.
 
-<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/1ef09516-726a-4bb6-a8e3-0855f43330a9" />
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/1ef09516-726a-4bb6-a8e3-0855f43330a9" />
 
 # **Controller Board**
 ***
 Controls motors, heaters, sensors and the overall printing process
 
-<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/345d607c-d9e5-49f8-8285-f84e7eebaeed" />
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/345d607c-d9e5-49f8-8285-f84e7eebaeed" />
 
 # **Heating Element**
 ***
 Heats the nozzle to melt the filament.
 
-<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/e7a67cae-db42-451f-a912-6b8b94b3a8a4" />
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/e7a67cae-db42-451f-a912-6b8b94b3a8a4" />
 
 # **Temperature Sensor**
 ***
 Measures the temperature of the nozzle and heated bed.
 
-<img width="704" height="435" alt="image" src="https://github.com/user-attachments/assets/23323cba-7f02-4330-9b8d-140f56433705" />
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/23323cba-7f02-4330-9b8d-140f56433705" />
 
 # **Power Supply**
 ***
@@ -119,19 +119,19 @@ Provides electrical power to the printer.
 ***
 Help the printer detect the limits and position of its moving axes.
 
-<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/03443fdc-4f8c-4d5f-b452-4c769f50f29a" />
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/03443fdc-4f8c-4d5f-b452-4c769f50f29a" />
 
 # **Display / Control Panel**
 ***
 Allows the user to control and monitor the printer.
 
-<img width="500" height="402" alt="image" src="https://github.com/user-attachments/assets/89ff726e-5aa9-4553-8c06-7eb9eff658c2" />
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/89ff726e-5aa9-4553-8c06-7eb9eff658c2" />
 
 # **Cooling Fan**
 ***
 Cools the printed material and helps maintain proper printing temperature.
 
-<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/da971f2b-fa17-4a3b-848a-f2be60518c33" />
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/da971f2b-fa17-4a3b-848a-f2be60518c33" />
 
 # **LIST OF WEBSITE TO RELATED TO 3D PRINTER**
 ***
