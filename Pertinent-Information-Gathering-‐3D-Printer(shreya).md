@@ -382,13 +382,11 @@ Purpose: PLA filament is the printing material that is melted and deposited laye
 [4] Stratasys, "DLP 3D Printing Technology."  
 [5] Ministry of Heavy Industries, Government of India, "Additive Manufacturing Technologies."
 
-
-7.| Sl. No. | Place Observed | Observation | Brief Description |
-|---|---|---|---|
-| 1 | Local Market | Availability of 3D printer components | Components such as stepper motors, wires, switches, power supplies and cooling fans are available and can be useful for constructing a 3D printer. |
-| 2 | Online Market | Availability of complete 3D printers | Different types of 3D printers with different specifications, sizes and prices are available online. This helps in comparing existing products. |
-| 3 | Online Market | Availability of 3D printing filament | Materials such as PLA and ABS filament are available in different colours and quantities for making 3D-printed objects. |
-| 4 | College Laboratory | Existing 3D printing facilities | A 3D printer in the college laboratory can be studied to understand its components, operation and printing process. |
-| 5 | College Laboratory / Workshop | 3D-printed prototypes and models | 3D printers can be used to produce prototypes, educational models and mechanical parts quickly. |
-| 6 | Local Workshop | Availability of mechanical components | Parts such as bearings, rods, belts, screws and couplings can be obtained from local workshops or hardware shops. |
-| 7 | Online Market | Availability of replacement parts | Replacement parts such as nozzles, hot ends, print beds and belts are available online, making maintenance easier. |
+| Sl. No. | Place Observed | Observation | Brief Description |
+| 1 | Local Market | 3D Printer Components | Stepper motors, wires, switches, power supplies and cooling fans are available for constructing a 3D printer. |
+| 2 | Online Market | Complete 3D Printers | Different types of 3D printers with different specifications, sizes and prices are available online. |
+| 3 | Online Market | 3D Printing Filament | PLA and ABS filaments are available in different colours and quantities for making 3D-printed objects. |
+| 4 | College Laboratory | Existing 3D Printer | A 3D printer can be studied to understand its components and working process. |
+| 5 | College Laboratory | 3D-Printed Models | 3D printers can be used to produce prototypes, educational models and mechanical parts quickly. |
+| 6 | Local Workshop | Mechanical Components | Bearings, rods, belts, screws and couplings are available and can be used in a 3D printer. |
+| 7 | Online Market | Replacement Parts | Nozzles, hot ends, print beds and belts are available online for maintenance and repair. |
