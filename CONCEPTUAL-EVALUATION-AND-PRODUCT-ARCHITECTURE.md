@@ -23,3 +23,17 @@
 | **Score (+)** | | **0** | **33** | **27** | **24** |
 | **Score (-)** | | **0** | **0** | **0** | **9** |
 | **Total** | | **0** | **33** | **27** | **15** |
+
+## ** Justification for Pugh Chart Scores**
+
+### ****The designs are compared with Design 1, which is taken as the Datum. The comparison is based on safety, ease of use, portability, use of standard components, and cost.****
+ 
+| Design No. | Objective | Score Allocated | Justification for the Score |
+|---:|---|---:|---|
+| 1 | **SAFETY** | 0 | Used as the reference solution for assessing the safety of other designs. |
+| 1 | **EASE OF USE** | 0 | Used as the reference model for comparing the operational ease of alternative designs. |
+| 1 | **PORTABILITY** | 0 | Its size and weight serve as the reference for evaluating the portability of other designs. |
+| 1 | **USE OF STANDARD** | 0 | Serves as the standard for assessing the availability and use of standard components. |
+| 1 | **COST** | 0 | Its estimated component and production expenses are taken as the baseline. |
+
+### TOTAL SCORE :33
