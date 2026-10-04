@@ -141,29 +141,22 @@ The following components and sub-components are required for the design and deve
 The controller receives printing instructions from the firmware. The stepper motors move the printer along the required axes using belts, pulleys and lead screws. The extruder pushes filament into the hotend, where it is heated and deposited through the nozzle. The print bed supports the object while it is built layer by layer. Temperature and position sensors provide information to the controller for proper operation.
 
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h2><span>Table 1. Information Collected by Various Sources</span></h2>
-Sl. No. | Components or Parts Used | Mechanism / Working Principle | Identified Link | Electronics | Mechanical
--- | -- | -- | -- | -- | --
-1 | Frame | Provides rigid structural support to the printer and holds all major components in position. | Instructables / DIY 3D Printer Projects | — | Aluminium extrusion / rigid frame
-2 | Stepper Motors | Convert electrical pulses into controlled rotational movement for the printer axes and extruder. | Digital Citizen / 3D Printer Build Guide | Stepper motor | Motor mounting brackets
-3 | Belts and Pulleys | Transfer motor rotation into linear movement of the X and Y axes. | 3D Printing Basics / DIY Projects | Stepper motor control | Timing belts and pulleys
-4 | Lead Screw | Converts rotational motion into controlled linear movement, mainly for Z-axis movement. | Digital Citizen / DIY 3D Printer Projects | Stepper motor | Lead screw and nut
-5 | Linear Rods / Rails | Guide the moving components along a straight path and improve movement accuracy. | MatterHackers / 3D Printer Anatomy | — | Linear rods / rails
-6 | Extruder | Pushes the filament towards the hotend at a controlled rate. | Prusa / 3D Printer Guides | Extruder motor | Gears and filament path
-7 | Hotend | Heats the filament until it becomes suitable for extrusion through the nozzle. | Prusa / 3D Printer Guides | Heater cartridge and thermistor | Heat block, heat sink
-8 | Nozzle | Deposits the melted filament onto the print surface to form each layer. | MatterHackers / Prusa | — | Brass / hardened nozzle
-9 | Print Bed | Provides the surface on which the printed object is built layer by layer. | MatterHackers / Prusa | Bed heater and temperature sensor | Print surface and bed support
-10 | Cooling Fan | Cools the printed material and/or hotend components to maintain proper operation. | 3D Printer Anatomy Resources | Fan | Fan mount
-11 | Controller Board | Processes printing instructions and controls motors, heaters, fans and sensors. | DIY 3D Printer Build Guides | Microcontroller / controller board | Electronic mounting
-12 | Temperature Sensor | Measures the temperature of the hotend and/or print bed and sends feedback to the controller. | Prusa Glossary / Printer Guides | Thermistor | Sensor mounting
-13 | End Stops / Limit Switches | Detect the reference or end position of moving axes. | DIY 3D Printer Projects | Limit switches | Switch brackets
-14 | Power Supply | Converts and supplies electrical power required by the printer components. | DIY 3D Printer Build Guides | Power supply unit | Electrical enclosure / mounting
-15 | Firmware | Controls the printer hardware and converts commands into actions by motors, heaters and other components. | Prusa / DIY Printer Resources | Controller firmware | —
-
-</body></html><!--EndFragment-->
-</body>
-</html>
+| Sl. No. | Components or Parts Used | Mechanism / Working Principle | Identified Link | Electronics | Mechanical |
+|---|---|---|---|---|---|
+| 1 | Frame | Provides rigid structural support and holds all printer components. | https://www.instructables.com/Bergen-Makerspace-Transportable-3D-Printer/ | — | Aluminium frame |
+| 2 | Stepper Motors | Convert electrical signals into controlled rotational movement. | https://www.digitalcitizen.life/how-to-build-a-3d-printer/ | Stepper motor | Motor mount |
+| 3 | Belts and Pulleys | Transfer motor rotation into linear movement of the printer axes. | https://3dprintingbasics.com/blog/what-is-an-fdm-3d-printer-2026-ultimate-guide/ | Stepper motor | Timing belt and pulley |
+| 4 | Lead Screw | Converts rotational motion into controlled linear movement, mainly along the Z-axis. | https://www.digitalcitizen.life/how-to-build-a-3d-printer/ | Stepper motor | Lead screw and nut |
+| 5 | Linear Rods / Rails | Guide the moving parts along a straight path. | https://www.matterhackers.com/articles/anatomy-of-a-3d-printer | — | Linear rods / rails |
+| 6 | Extruder | Feeds the filament towards the hotend at a controlled rate. | https://www.prusa3d.com/page/3d-printer-glossary_341/ | Extruder motor | Gears and filament path |
+| 7 | Hotend | Heats the filament so that it can be deposited through the nozzle. | https://www.prusa3d.com/page/3d-printer-glossary_341/ | Heater and thermistor | Heat block and heat sink |
+| 8 | Nozzle | Deposits melted filament onto the print bed layer by layer. | https://www.matterhackers.com/articles/anatomy-of-a-3d-printer | — | Brass / hardened nozzle |
+| 9 | Print Bed | Provides the surface on which the printed object is built. | https://www.matterhackers.com/articles/anatomy-of-a-3d-printer | Bed heater and sensor | Print surface and bed support |
+| 10 | Cooling Fan | Cools the printed material and printer components. | https://www.prusa3d.com/page/3d-printer-glossary_341/ | Fan | Fan mount |
+| 11 | Controller Board | Controls motors, heaters, fans and sensors according to printing instructions. | https://www.digitalcitizen.life/how-to-build-a-3d-printer/ | Microcontroller | Board mounting |
+| 12 | Temperature Sensor | Measures the temperature of the hotend and print bed. | https://www.prusa3d.com/page/3d-printer-glossary_341/ | Thermistor | Sensor mounting |
+| 13 | End Stops / Limit Switches | Detect the reference and end positions of moving axes. | https://www.digitalcitizen.life/how-to-build-a-3d-printer/ | Limit switches | Switch brackets |
+| 14 | Power Supply | Provides electrical power to the printer components. | https://www.digitalcitizen.life/how-to-build-a-3d-printer/ | Power supply unit | Electrical mounting |
+| 15 | Firmware | Controls the printer hardware and interprets printing commands. | https://www.prusa3d.com/page/3d-printer-glossary_341/ | Controller firmware | — |
 
 
