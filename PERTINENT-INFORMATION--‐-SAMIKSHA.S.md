@@ -14,6 +14,9 @@ The following are some existing 3D printers available in the market. They were s
 ### 1. Creality Ender 3 Series
 Creality Ender 3 is a popular entry-level FDM 3D printer. It uses a Cartesian movement system and is designed for beginners, students and hobbyists. It is known for its relatively simple structure and affordable cost.
 
+<img width="447" height="447" alt="CREALITY" src="https://github.com/user-attachments/assets/d4f76aee-cb62-4ff6-a241-93363aa635a3" />
+
+
 
 
 ### 2. Bambu Lab A1
