@@ -376,14 +376,14 @@ Purpose: PLA filament is the printing material that is melted and deposited laye
 
 ### References
 
-[1] Stratasys, "FDM 3D Printing Technology."  
+7.[1] Stratasys, "FDM 3D Printing Technology."  
 [2] UltiMaker, "Stereolithography (SLA) 3D Printing."  
 [3] Formlabs, "SLS 3D Printing Technology."  
 [4] Stratasys, "DLP 3D Printing Technology."  
 [5] Ministry of Heavy Industries, Government of India, "Additive Manufacturing Technologies."
 
 
-| Sl. No. | Place Observed | Observation | Brief Description |
+8.| Sl. No. | Place Observed | Observation | Brief Description |
 |---------|----------------|-------------|-------------------|
 | 1 | Local Electronics Market | Availability of 3D printer components | Components such as stepper motors, wires, switches, power supplies and cooling fans are available and can be used for building a 3D printer. |
 | 2 | Online Market | Availability of 3D printers | Different types of 3D printers with different specifications, sizes and prices are available online. |
