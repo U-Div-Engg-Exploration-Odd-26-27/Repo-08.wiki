@@ -349,7 +349,7 @@ Filament guide
 
 Purpose: PLA filament is the printing material that is melted and deposited layer by layer to create the 3D objects
 
-| Sl. No.5 | Components or Parts Used | Mechanism / Working Principle | Identified Link | Electronics | Mechanical |
+5.| Sl. No.| Components or Parts Used | Mechanism / Working Principle | Identified Link | Electronics | Mechanical |
 |---|---|---|---|---|---|
 | 1 | Hot End | Heats the filament and melts it before deposition through the nozzle. | https://www.prusa3d.com/page/3d-printer-glossary_341/ | Heater, thermistor | Heat block, heat sink |
 | 2 | Arduino Mega | Processes commands and controls the different operations of the printer. | https://docs.arduino.cc/hardware/mega-2560/ | Microcontroller | Board mounting |
