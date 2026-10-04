@@ -202,3 +202,20 @@ The following observations were made by studying existing 3D printers, online pr
 These observations helped us understand the commonly used components, materials, mechanisms and electronic systems in existing 3D printers. They will be useful while selecting suitable components for our proposed design.
 
 
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h2><span>Q8. Cost Estimation of Existing Solutions</span></h2><p><span>Existing commercial 3D printers are available in different price ranges depending on their features, printing speed, build volume and automation. Advanced and professional models are generally more expensive.</span></p>
+Existing Solution | Type | Approximate Price Range | Main Features
+-- | -- | -- | --
+Creality Ender 3 Series | FDM | ₹15,000–₹25,000 | Basic, suitable for beginners
+Anycubic Kobra Series | FDM | ₹20,000–₹35,000 | Auto-leveling and easy operation
+Bambu Lab A1 | FDM | ₹30,000–₹45,000 | Automatic calibration and fast printing
+Creality K1 Series | FDM | ₹40,000–₹60,000 | High-speed CoreXY printing
+Bambu Lab X1 Carbon | FDM | ₹1,00,000+ | Advanced automation and monitoring
+
+<h3><span>Conclusion</span></h3><p><span>The study shows that existing commercial 3D printers can be costly, especially models with advanced features. Therefore, our project aims to explore a simpler and more affordable 3D printer design by selecting suitable mechanical and electronic components while maintaining acceptable printing performance.</span></p></body></html><!--EndFragment-->
+</body>
+</html>
+
+
