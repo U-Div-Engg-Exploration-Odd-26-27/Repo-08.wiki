@@ -1,8 +1,4 @@
-Perfect! 😄 Your project is 3D Printer.
-
-We’ll follow your document one question at a time. The first question asks what information sources should be searched. 
-
-Step 1️⃣ — Information Sources for a 3D Printer
+Step 1️⃣ — Information Sources for 3D Printer
 
 For your 3D printer project, we can search:
 
@@ -31,8 +27,3 @@ For your 3D printer project, we can search:
 
 
 
-✅ Step 1 is done.
-
-Next is Step 2: “What are the existing solutions to the problem?” 
-
-If you say “next”, we'll do Step 2 together. 💗
