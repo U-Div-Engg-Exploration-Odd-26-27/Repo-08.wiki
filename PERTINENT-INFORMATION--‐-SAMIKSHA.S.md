@@ -160,3 +160,21 @@ The controller receives printing instructions from the firmware. The stepper mot
 | 15 | Firmware | Controls the printer hardware and interprets printing commands. | https://www.prusa3d.com/page/3d-printer-glossary_341/ | Controller firmware | — |
 
 
+## Q6. What direct solutions are available for the need statement?
+
+The following are existing 3D printers available in the market and were studied as direct solutions for the proposed 3D printer.
+
+1. **Creality Ender 3** – A popular FDM 3D printer that uses a Cartesian motion system. It consists of a frame, stepper motors, belts, lead screws, extruder, hotend, nozzle and print bed.
+
+2. **Bambu Lab A1** – An FDM 3D printer designed for easy operation and automated calibration. It uses controlled movement of the print head and print bed to produce objects layer by layer.
+
+3. **Bambu Lab P1S** – An enclosed FDM 3D printer designed for high-speed and reliable printing. The enclosure provides a controlled printing environment.
+
+4. **Prusa MK4S** – An FDM 3D printer designed for accurate and reliable printing. It uses a controlled motion system, extrusion system, heated print bed and automatic calibration features.
+
+
+### Conclusion
+
+The study of these existing market solutions helped us understand the commonly used frame structures, motion mechanisms, extrusion systems, print beds, electronic components and control systems. These solutions can be used as references while developing our proposed 3D printer.
+
+
