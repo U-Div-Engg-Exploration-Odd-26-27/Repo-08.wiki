@@ -11,8 +11,9 @@ A 3D printer is a modern manufacturing device that produces physical objects dir
 # ******Main Parts of a 3D Printer******
 A 3D printer has several important parts:
 
-# 1. # Print Head
-### ****The print head is responsible for placing the printing material in the correct position. In many printers, it contains a nozzle through which melted plastic comes out****
+# ****1.HOT END****
+
+### ****The hot end is the part that heats the filament until it melts. The melted filament then passes through the nozzle to create the object.****
 <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/e4f2d773-e081-493f-a7a0-f0d5136c9431" />
 
 
@@ -28,41 +29,53 @@ A 3D printer has several important parts:
 <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/c642ed0b-4c6f-4e7e-be32-70519026665b" />
 
 
-# ****4. Extruder****
 
-### ****The extruder pushes plastic filament toward the heated nozzle. It controls the amount of material supplied during printing.****
-
-# ****5. Heating Element****
+# ****4. Heating Element****
 
 ### ****The heating element heats the printing material to the required temperature. In filament-based printers, it melts the plastic before it comes out of the nozzle.****
 
-# ****6. Motors****
+# ****5. STEPPER Motors****
 ### ****Small motors move the print head or build platform in different directions. These movements allow the printer to create the required shape accurately****
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/dd8fe82c-232a-427d-a8ca-cf3445102c4c" />
 
-7. Cooling Fan
 
-The cooling fan cools the plastic after it comes out of the nozzle. It helps the printed layers become solid.
+# ****6. Cooling Fan****
 
-8. Frame
+### ****The cooling fan cools the plastic after it comes out of the nozzle and helps it become solid.****
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/99b907b3-7a2d-4f34-9adf-9c72581e7d8e" />
 
-The frame is the main body of the 3D printer. It holds all the parts together and keeps the printer stable.
 
-9. Belts
+# ****7. Frame****
 
-Belts help move the print head smoothly and accurately.
+### ****The frame is the main structure of the printer. It holds all the parts together.****
+<img width="200" height="200" alt="Screenshot 2026-10-04 171700" src="https://github.com/user-attachments/assets/74440e9c-9de0-4395-bb32-66bd7e4fb8d5" />
 
-10. Display Screen
 
-The display screen allows the user to control the printer and change settings such as temperature and printing speed.
+ # ****8. Belts****
 
-11. Filament Holder
+### ****Belts help move the print head smoothly and accurately.****
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/3ae7c2b4-fcb6-4786-9e0e-7739a735d699" />
 
-The filament holder holds the filament spool and allows the filament to move smoothly toward the extruder.
+# ****9. Display Screen****
 
-12. Power Supply
+### ****The display screen allows the user to control the printer and change settings.****
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/56bc6695-223a-4349-8f9e-d016bc23d172" />
 
-The power supply provides electricity to the printer and its different parts.
 
-13. Endstop Sensor
+ # ****10. Filament Holder****
 
-The endstop sensor tells the printer when a moving part has reached its correct position.
+### ****The filament holder holds the filament spool and allows the filament to move toward the printer.****
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/08d74415-ffc8-479c-ba71-a1151ee8e0b8" />
+
+
+ # ****11. Power Supply****
+
+### ****The power supply provides electricity to the printer and its different parts.****
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/66bc1ad3-024f-4201-8c4f-bcc5e2cfb46a" />
+
+
+# ****12. Endstop Sensor****
+
+### ****The endstop sensor tells the printer when a moving part has reached its correct position.****
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/295b6e73-fc3c-4464-b782-f75ccec79344" />
+
