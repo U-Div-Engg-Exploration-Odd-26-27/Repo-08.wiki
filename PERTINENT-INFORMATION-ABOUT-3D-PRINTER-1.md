@@ -2,6 +2,7 @@
 ***
 A 3D printer is a machine that creates three-dimensional objects from a digital design by adding material layer by layer. It is mainly used to make prototypes, models, and small parts quickly and accurately.
 
+<img width="224" height="224" alt="image" src="https://github.com/user-attachments/assets/7469787b-b3a7-42f8-81d3-c5e0b2d572d7" />
 
 
 # **BASIC WORKING PRINCIPLE**
