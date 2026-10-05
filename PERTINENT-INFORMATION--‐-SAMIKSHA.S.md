@@ -98,36 +98,79 @@ The following components and sub-components are required for the design and deve
 <img width="447" height="447" alt="image" src="https://github.com/user-attachments/assets/6a401e63-8283-48bc-84ac-2135d27788a1" />
 
 2. **Linear Rails / Linear Rods** – Guide the moving parts in a straight path.
+<img width="375" height="375" alt="image" src="https://github.com/user-attachments/assets/ceb70592-5f7c-4282-9707-49e9d83923dd" />
+
+
 
 3. **Belts and Pulleys** – Transfer the rotational motion of the motors into linear movement along the required axis.
 
+<img width="441" height="453" alt="image" src="https://github.com/user-attachments/assets/9b85949b-fa0e-4f13-aa13-2f6055e5fc51" />
+
 4. **Lead Screws** – Convert the rotational motion of the motor into controlled linear movement, mainly for the Z-axis.
+<img width="350" height="306" alt="image" src="https://github.com/user-attachments/assets/d1ed1982-d770-4c09-b11e-98b5e6693e4e" />
+
+
 
 5. **Print Bed** – Provides the surface on which the printed object is formed.
 
+<img width="447" height="447" alt="image" src="https://github.com/user-attachments/assets/defeac7c-6063-435a-b255-737da6c1b366" />
+
+
+
 6. **Bed Support** – Holds the print bed firmly and allows it to move when required.
 
+<img width="447" height="447" alt="image" src="https://github.com/user-attachments/assets/f9d2cfa4-18d7-4c2c-8c32-94bf73d20cf2" />
+
+
 7. **Extruder** – Feeds the filament towards the hotend.
+<img width="447" height="447" alt="image" src="https://github.com/user-attachments/assets/3c9cf411-26f2-4a73-ad68-8b8de07e752b" />
+
+
 
 8. **Hotend** – Heats the filament so that it can be deposited through the nozzle.
+<img width="447" height="447" alt="image" src="https://github.com/user-attachments/assets/4da9f22a-cf56-4474-a921-0582f95414aa" />
+
+
+
+
 
 9. **Nozzle** – Deposits the melted filament onto the print bed in thin layers.
+<img width="549" height="364" alt="image" src="https://github.com/user-attachments/assets/fc675f7c-3294-4bab-8208-9238786cb423" />
+
 
 10. **Cooling Fan** – Helps cool the printed material and printer components.
+<img width="447" height="447" alt="image" src="https://github.com/user-attachments/assets/247ad579-9d78-4271-a9d2-f458de68b6c5" />
+
+
+
 
 ### Electronic Components
 
 11. **Stepper Motors** – Provide controlled rotational movement for the X, Y and Z axes and extrusion.
+<img width="464" height="431" alt="image" src="https://github.com/user-attachments/assets/d6f8e033-3b52-4cdf-bfdd-d1308a30e9b8" />
+
 
 12. **Controller Board** – Controls the motors, heaters, fans and sensors according to the printing instructions.
+<img width="447" height="447" alt="image" src="https://github.com/user-attachments/assets/ddd292b6-19cd-45b5-bb18-fda165670d28" />
+
+
 
 13. **Stepper Motor Drivers** – Control the operation and movement of the stepper motors.
 
+<img width="447" height="447" alt="image" src="https://github.com/user-attachments/assets/445f3d9e-cd4e-43f4-8a52-fbc030c9b26f" />
+
+
 14. **Thermistors / Temperature Sensors** – Measure the temperature of the hotend and heated bed.
+<img width="535" height="572" alt="image" src="https://github.com/user-attachments/assets/4e5a8092-0fd7-432f-b004-1d8991d9a580" />
+
 
 15. **Power Supply** – Provides electrical power to the controller, motors, heaters and other electronic components.
+<img width="635" height="314" alt="image" src="https://github.com/user-attachments/assets/efae0188-d9fd-446f-b6fa-589a7cb6232d" />
+
 
 16. **End Stops / Limit Switches** – Detect the position limits of the moving axes.
+<img width="554" height="554" alt="image" src="https://github.com/user-attachments/assets/307851dc-20a6-4585-82fd-eb9ce968b4b4" />
+
 
 17. **Wiring and Connectors** – Connect the different electrical and electronic components.
 
