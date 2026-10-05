@@ -18,11 +18,11 @@
 | Safety | 9 | DATUM | + | + | - |
 | Ease of use | 7 | DATUM | + | + | + |
 | Portability | 5 | DATUM | + | + | + |
-| Use of standard components | 0 | DATUM | + | 0 | + |
+| Use of standard components | +| DATUM | + | 0 | + |
 | Cost | 6 | DATUM | + | + | + |
-| **Score (+)** | | **0** | **33** | **21** | **24** |
+| **Score (+)** | | **0** | **33** | **27** | **24** |
 | **Score (-)** | | **0** | **0** | **0** | **9** |
-| **Total** | | **0** | **33** | **21** | **15** |
+| **Total** | | **0** | **33** | **27** | **15** |
 
 ## ** Justification for Pugh Chart Scores**
 
@@ -54,7 +54,7 @@
 | 3 | **EASE OF USE** | 7 | Moderate – Requires some adjustment and calibration of the different mechanisms. |
 | 3 | **PORTABILITY** | 5 | The additional frame and components make it comparatively less convenient to transport. |
 | 3 | **USE OF STANDARD** | 6 | Uses standard components but also requires several custom 3D-printed parts. |
-| 3 | **COST** | 6 | Additional custom components, control elements and structural parts may increase the overall cost. |
+| 3 | **COST** | 0 | Additional custom components, control elements and structural parts may increase the overall cost. |
 ## **TOTAL SCORE**:27
 
 ## **Design 4**
