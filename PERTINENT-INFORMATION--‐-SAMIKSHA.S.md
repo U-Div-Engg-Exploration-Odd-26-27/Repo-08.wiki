@@ -94,6 +94,9 @@ The following components and sub-components are required for the design and deve
 
 1. **Frame** – Provides the main structural support for all the printer components.
 
+         
+<img width="447" height="447" alt="image" src="https://github.com/user-attachments/assets/6a401e63-8283-48bc-84ac-2135d27788a1" />
+
 2. **Linear Rails / Linear Rods** – Guide the moving parts in a straight path.
 
 3. **Belts and Pulleys** – Transfer the rotational motion of the motors into linear movement along the required axis.
