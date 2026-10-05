@@ -18,8 +18,8 @@
 | Safety | 9 | DATUM | + | + | - |
 | Ease of use | 7 | DATUM | + | + | + |
 | Portability | 5 | DATUM | + | + | + |
-| Use of standard components | +| DATUM | + | 0 | + |
-| Cost | 6 | DATUM | + | + | + |
+| Use of standard components | +| DATUM | + | + | + |
+| Cost | 6 | DATUM | + | 0 | + |
 | **Score (+)** | | **0** | **33** | **27** | **24** |
 | **Score (-)** | | **0** | **0** | **0** | **9** |
 | **Total** | | **0** | **33** | **27** | **15** |
