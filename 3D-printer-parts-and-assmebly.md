@@ -1,3 +1,11 @@
+# 3D printer assembly 
+
+
+<img width="541" height="606" alt="image" src="https://github.com/user-attachments/assets/ab40c750-f3c5-4b95-89cf-555cabe94a8e" />
+
+<img width="530" height="530" alt="image" src="https://github.com/user-attachments/assets/1c542060-e32b-4a0d-bdb3-cdc00b457f3a" />
+
+
 # PARTS DONE BY TILAK 
 1.Stepper motor
 
@@ -27,7 +35,7 @@ dimension-
 
 5.X moving part
 
-dimension
+dimension-
 
 <img width="497" height="365" alt="image" src="https://github.com/user-attachments/assets/f4163c68-143b-4ef9-aa41-fd5cc8e42e4a" />
 
@@ -35,25 +43,25 @@ dimension
 # PARTS DONE BY SAMIKHSA
 1.Z axis rods
 
-dimension
+dimension-
 
 <img width="249" height="494" alt="image" src="https://github.com/user-attachments/assets/6bb1460f-9a03-49e6-a814-017ca375cb31" />
 
 2.Z axis holder
 
-dimension
+dimension-
 
 <img width="352" height="242" alt="image" src="https://github.com/user-attachments/assets/08778a3d-b263-4ae3-8f7f-df3eef09acb1" />
 
 3.Base
 
-dimension
+dimension-
 
 <img width="722" height="438" alt="image" src="https://github.com/user-attachments/assets/416b38c3-93be-44f4-9bb7-bea5e9a781b9" />
 
 4.Frame 
 
-dimension
+dimension-
 
 <img width="544" height="522" alt="image" src="https://github.com/user-attachments/assets/76dcd94c-a036-47af-8aa4-cb69021f8355" />
 
@@ -62,25 +70,25 @@ dimension
 
 1.Extuder
 
-Dimension
+dimension-
 
 <img width="269" height="348" alt="image" src="https://github.com/user-attachments/assets/c555cfe3-eb28-492c-92b9-4f3bac0e3e0a" />
 
 2.Belt
 
-dimension
+dimension-
 
 <img width="602" height="269" alt="image" src="https://github.com/user-attachments/assets/eee0bdbd-31cf-4c3b-a7f7-8fa0a71c0f48" />
 
 3.Y axis rod
 
-dimension
+dimension-
 
 <img width="289" height="381" alt="image" src="https://github.com/user-attachments/assets/2d044b8a-41ff-47c1-92c7-eaee4847dca3" />
 
 4.holder
 
-dimension
+dimension-
 
 <img width="505" height="288" alt="image" src="https://github.com/user-attachments/assets/7255297d-72fa-44b9-a204-9b4b23336f65" />
 
@@ -88,25 +96,25 @@ dimension
 
 1.X axis rod
 
-dimension
+dimension-
 
 <img width="594" height="441" alt="image" src="https://github.com/user-attachments/assets/b7393e1a-7cf4-4f3a-8ad5-fdbbb0e29817" />
 
 2.X axis part 2
 
-dimension
+dimension-
 
 <img width="514" height="386" alt="image" src="https://github.com/user-attachments/assets/83aa0e9e-5be1-4dcd-a890-d8cc433ac213" />
 
 3.X axis part 1
 
-dimension
+dimension-
 
 <img width="434" height="346" alt="image" src="https://github.com/user-attachments/assets/9c02ef0b-9f07-47d4-a7cf-39a04ced08f4" />
 
 4.Stepper motor barckets  
 
-dimension
+dimension-
 
 <img width="286" height="282" alt="image" src="https://github.com/user-attachments/assets/a5724b75-67b3-4ad1-82bd-da9225f67b32" />
 
