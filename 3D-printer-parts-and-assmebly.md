@@ -118,3 +118,7 @@ dimension-
 
 <img width="286" height="282" alt="image" src="https://github.com/user-attachments/assets/a5724b75-67b3-4ad1-82bd-da9225f67b32" />
 
+# Circuit Diagram
+
+<img width="1600" height="1000" alt="WhatsApp Image 2026-11-13 at 10 32 07 AM" src="https://github.com/user-attachments/assets/3ad6e184-1c05-4b24-8c4f-eaba942ed2b8" />
+
