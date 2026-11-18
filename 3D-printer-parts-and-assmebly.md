@@ -53,13 +53,7 @@ dimension-
 
 <img width="352" height="242" alt="image" src="https://github.com/user-attachments/assets/08778a3d-b263-4ae3-8f7f-df3eef09acb1" />
 
-3.Base
-
-dimension-
-
-<img width="722" height="438" alt="image" src="https://github.com/user-attachments/assets/416b38c3-93be-44f4-9bb7-bea5e9a781b9" />
-
-4.Frame 
+3.Frame 
 
 dimension-
 
@@ -74,19 +68,13 @@ dimension-
 
 <img width="269" height="348" alt="image" src="https://github.com/user-attachments/assets/c555cfe3-eb28-492c-92b9-4f3bac0e3e0a" />
 
-2.Belt
-
-dimension-
-
-<img width="602" height="269" alt="image" src="https://github.com/user-attachments/assets/eee0bdbd-31cf-4c3b-a7f7-8fa0a71c0f48" />
-
-3.Y axis rod
+2.Y axis rod
 
 dimension-
 
 <img width="289" height="381" alt="image" src="https://github.com/user-attachments/assets/2d044b8a-41ff-47c1-92c7-eaee4847dca3" />
 
-4.holder
+3.holder
 
 dimension-
 
@@ -106,13 +94,8 @@ dimension-
 
 <img width="514" height="386" alt="image" src="https://github.com/user-attachments/assets/83aa0e9e-5be1-4dcd-a890-d8cc433ac213" />
 
-3.X axis part 1
 
-dimension-
-
-<img width="434" height="346" alt="image" src="https://github.com/user-attachments/assets/9c02ef0b-9f07-47d4-a7cf-39a04ced08f4" />
-
-4.Stepper motor barckets  
+3.Stepper motor barckets  
 
 dimension-
 
