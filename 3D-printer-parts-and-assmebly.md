@@ -124,11 +124,14 @@ dimension-
 
 parts done by shreya ;
 1) BELT
-<img width="862" height="561" alt="Screenshot 2026-11-18 094412" src="https://github.com/user-attachments/assets/7e883b0a-3ffe-4343-8e17-c76eb77cc5ea" />
+ 
+<img width="852" height="377" alt="image" src="https://github.com/user-attachments/assets/3e6e9450-c76f-4551-97c7-2cc5733c704c" />
+
 
 2) BASE
 
-<img width="1230" height="611" alt="Screenshot 2026-11-18 094558" src="https://github.com/user-attachments/assets/863db511-0d78-44ae-96e4-4afb16eef519" />
+<img width="1157" height="570" alt="image" src="https://github.com/user-attachments/assets/ace53248-8be8-4c92-a739-c84a2d6f1ce2" />
+
 
 3) X AXIS PART 1
 
