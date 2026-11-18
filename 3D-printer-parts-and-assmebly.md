@@ -122,3 +122,18 @@ dimension-
 
 <img width="1600" height="1000" alt="WhatsApp Image 2026-11-13 at 10 32 07 AM" src="https://github.com/user-attachments/assets/3ad6e184-1c05-4b24-8c4f-eaba942ed2b8" />
 
+parts done by shreya ;
+1) BELT
+<img width="862" height="561" alt="Screenshot 2026-11-18 094412" src="https://github.com/user-attachments/assets/7e883b0a-3ffe-4343-8e17-c76eb77cc5ea" />
+
+2) BASE
+
+<img width="1230" height="611" alt="Screenshot 2026-11-18 094558" src="https://github.com/user-attachments/assets/863db511-0d78-44ae-96e4-4afb16eef519" />
+
+3) X AXIS PART 1
+
+<img width="1042" height="511" alt="Screenshot 2026-11-18 094533" src="https://github.com/user-attachments/assets/a1e911b1-ff2e-4cac-942f-d933ef88d39b" />
+
+
+
+
