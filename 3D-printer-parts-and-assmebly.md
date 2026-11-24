@@ -102,7 +102,7 @@ dimension-
 <img width="286" height="282" alt="image" src="https://github.com/user-attachments/assets/a5724b75-67b3-4ad1-82bd-da9225f67b32" />
 
 
-# PARTS DONE BY SHREYA;
+# PARTS DONE BY SHREYA
 
 1) BELT
  
