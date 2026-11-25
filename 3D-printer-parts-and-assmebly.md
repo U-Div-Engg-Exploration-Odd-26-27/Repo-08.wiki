@@ -28,7 +28,7 @@
 <img width="497" height="365" alt="image" src="https://github.com/user-attachments/assets/f4163c68-143b-4ef9-aa41-fd5cc8e42e4a" />
 
 
-# PARTS DONE BY SAMIKHSA
+# PARTS DONE BY SAMIKSHA
 1.Z axis rods
 
 <img width="249" height="494" alt="image" src="https://github.com/user-attachments/assets/6bb1460f-9a03-49e6-a814-017ca375cb31" />
